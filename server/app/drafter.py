@@ -74,6 +74,9 @@ def template_draft(profile, person, reasons):
         ], seed)
         facts_used.append(kinds["school"]["text"])
         subject = "{} alum, interested in {}".format(school, startup)
+        if "company" in kinds:
+            opener += " We have {} in common too.".format(kinds["company"]["value"])
+            facts_used.append(kinds["company"]["text"])
     elif "company" in kinds:
         company = kinds["company"]["value"]
         opener = "I noticed you were at {} before {}. I've worked there too, so your path caught my eye.".format(company, startup)
