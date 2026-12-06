@@ -1,0 +1,18 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# node
+node_modules/
+web/dist/
+
+# local stuff
+.env
+*.db
+server/uploads/
+server/data/email_results.csv
+.vscode/
+.idea/
+.DS_Store
