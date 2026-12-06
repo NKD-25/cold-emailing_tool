@@ -6,6 +6,8 @@ You add your background (CV upload or paste), it ranks founders from a hand-buil
 
 No API keys, no paid services. Runs on a laptop.
 
+Full docs: **[docs/GUIDE.md](docs/GUIDE.md)** (running it, how each part works, tech stack, API, config, deploying, troubleshooting) and **[docs/METHODOLOGY.md](docs/METHODOLOGY.md)** (approach, data, founder emails, costs, trade-offs).
+
 ```
 Your background  ->  People to contact  ->  Founder profile  ->  Review & send  ->  Outreach tracker
  (CV -> facts)       (ranked + reasons)     (bio, company)       (edit, test send)   (status, follow-ups)
