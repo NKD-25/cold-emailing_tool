@@ -16,3 +16,4 @@ server/data/email_results.csv
 .vscode/
 .idea/
 .DS_Store
+.claude/
