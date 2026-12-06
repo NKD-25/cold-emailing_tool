@@ -174,7 +174,7 @@ label > input, label > textarea, label > select { color: var(--text); font-weigh
 .status-follow { background: var(--warn-soft); color: var(--warn); }
 .email-unknown { background: #efeeea; }
 .email-valid { background: var(--accent-soft); color: var(--accent); }
-.email-risky, .email-catch_all { background: var(--warn-soft); color: var(--warn); }
+.email-risky, .email-catch_all, .email-unverified { background: var(--warn-soft); color: var(--warn); }
 
 .alert { background: var(--bad-soft); color: var(--bad); border-radius: 8px; padding: 10px 14px; font-size: 14px; margin: 12px 0; }
 .alert.info { background: var(--info-soft); color: #2d4f9c; }
